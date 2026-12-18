@@ -6,6 +6,10 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ## [Unreleased]
 
+## [0.0.24]
+
+- Maintenance release: updated how the extension is published to the VS Marketplace. No user-facing changes.
+
 ## [0.0.23]
 
 - Updated the Perplexity model list to current models: Claude 5.5 / Fable 5.2, GPT-6.2, Gemini 4 and Gemini 3.8 Flash, Grok 4.7. Removed models Perplexity no longer lists.
